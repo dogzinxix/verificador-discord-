@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificação Discord</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Verificação Discord</h1>
+
+  <input type="text" id="discordLink" placeholder="Cole o link do Discord aqui...">
+  <button class="btn" onclick="verificar()">Verificar</button>
+  <div class="alert" id="alert"></div>
+
+  <script>
+    function verificar() {
+      const link = document.getElementById('discordLink').value.trim();
+      const alertDiv = document.getElementById('alert');
+
+      if (link === '') {
+        alertDiv.textContent = 'Por favor, insira um link do Discord.';
+        return;
+      }
+
+      if (!link.startsWith('http')) {
+        alertDiv.textContent = 'Insira um link válido começando com https://';
+        return;
+      }
+
+      alertDiv.textContent = 'Redirecionando...';
+      setTimeout(() => {
+        window.location.href = link;
+      }, 800);
+    }
+  </script>
+</body>
+</html>

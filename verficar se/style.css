@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background: url('fundo.jpg') no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  backdrop-filter: blur(2px);
+}
+
+h1 {
+  color: white;
+  margin-bottom: 25px;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+}
+
+input {
+  width: 300px;
+  padding: 12px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  text-align: center;
+  font-size: 1em;
+  margin-bottom: 20px;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.btn {
+  background-color: rgba(88, 101, 242, 0.9);
+  color: white;
+  padding: 12px 35px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: 0.3s ease;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.btn:hover {
+  background-color: rgba(114, 137, 218, 1);
+  transform: scale(1.05);
+}
+
+.alert {
+  color: white;
+  margin-top: 10px;
+  text-shadow: 0 0 10px black;
+}
+
